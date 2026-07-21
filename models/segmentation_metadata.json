@@ -1,0 +1,20 @@
+{
+  "segments": {
+    "0": {
+      "count": 812,
+      "recency_mean": 182.8,
+      "frequency_mean": 1.0,
+      "monetary_mean": 5538.0,
+      "label": "At-Risk"
+    },
+    "1": {
+      "count": 91,
+      "recency_mean": 132.5,
+      "frequency_mean": 2.1,
+      "monetary_mean": 11032.3,
+      "label": "Champions"
+    }
+  },
+  "silhouette_score": 0.4666,
+  "n_clusters": 2
+}

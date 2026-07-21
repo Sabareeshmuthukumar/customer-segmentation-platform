@@ -1,0 +1,59 @@
+{
+  "model_type": "XGBClassifier",
+  "features": [
+    "frequency",
+    "monetary",
+    "avg_order_value",
+    "total_items_purchased",
+    "unique_products",
+    "customer_tenure_days",
+    "days_since_last_purchase",
+    "avg_items_per_order",
+    "avg_products_per_order"
+  ],
+  "accuracy": 1.0,
+  "f1_score": 1.0,
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 94.0
+    },
+    "1": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 87.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 181.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 181.0
+    }
+  },
+  "feature_importance": {
+    "frequency": 0.057,
+    "monetary": 0.0066,
+    "avg_order_value": 0.0003,
+    "total_items_purchased": 0.0153,
+    "unique_products": 0.0158,
+    "customer_tenure_days": 0.1716,
+    "days_since_last_purchase": 0.7292,
+    "avg_items_per_order": 0.0042,
+    "avg_products_per_order": 0.0
+  },
+  "n_train": 722,
+  "n_test": 181,
+  "n_churned": 433,
+  "n_total": 903,
+  "churn_rate": 0.4795
+}

@@ -1,0 +1,48 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: segmentation_db
+      POSTGRES_USER: segmentation_user
+      POSTGRES_PASSWORD: segmentation_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U segmentation_user -d segmentation_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_HOST: db
+      DATABASE_PORT: 5432
+      DATABASE_NAME: segmentation_db
+      DATABASE_USER: segmentation_user
+      DATABASE_PASSWORD: segmentation_pass
+    depends_on:
+      db:
+        condition: service_healthy
+
+  dashboard:
+    build: .
+    ports:
+      - "8501:8501"
+    command: streamlit run app/dashboard/app.py --server.port 8501 --server.address 0.0.0.0
+    environment:
+      DATABASE_HOST: db
+      DATABASE_PORT: 5432
+      DATABASE_NAME: segmentation_db
+      DATABASE_USER: segmentation_user
+      DATABASE_PASSWORD: segmentation_pass
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
