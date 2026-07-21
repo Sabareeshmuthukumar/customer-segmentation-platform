@@ -4,7 +4,7 @@ Enterprise-grade Customer Segmentation, Churn Prediction & Retention Analytics P
 
 ## Overview
 
-A production-ready data science application demonstrating end-to-end data engineering, machine learning, backend development, and dashboard capabilities.
+An interesting production-ready data science application demonstrating end-to-end data engineering, machine learning, backend development, and dashboard capabilities.
 
 ### Features
 
