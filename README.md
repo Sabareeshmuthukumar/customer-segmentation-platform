@@ -68,7 +68,7 @@ customer-segmentation-platform/
 ### Prerequisites
 
 - Python 3.14
-- PostgreSQL 17 (or use SQLite locally)
+- PostgreSQL 17
 - Git
 
 ### Installation
@@ -182,7 +182,3 @@ pytest tests/ -v
 | Segmentation | KMeans | Customer clustering | `segmentation_model.joblib` |
 | Churn | XGBoost | Churn prediction | `churn_model.joblib` |
 | Recommendations | Cosine Similarity | Product recommendations | `item_similarity.joblib` |
-
-## License
-
-This project is for educational and portfolio purposes.
